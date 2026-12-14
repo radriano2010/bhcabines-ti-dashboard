@@ -1,6 +1,6 @@
 {
     "servers": 5,
-    "workstations": 56,
+    "workstations": 55,
     "printers": 11,
     "networks": 1,
     "others": 4,
@@ -70,10 +70,6 @@
         {
             "name": "Separação",
             "ip": "192.168.254.137"
-        },
-        {
-            "name": "Marcão",
-            "ip": "192.168.254.140"
         },
         {
             "name": "Hudson",
@@ -322,5 +318,5 @@
             "ip": "192.168.254.29"
         }
     ],
-    "last_update": "10/12/2026 08:12:41"
+    "last_update": "14/12/2026 10:33:34"
 }
